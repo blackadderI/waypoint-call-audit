@@ -1,0 +1,4 @@
+arm,calls,requested,executed,truncated,wait_s,request_s,motion_s,settle_s,median_s,p90_s,inputTokens,cachedInputTokens,cacheWriteInputTokens,outputTokens,reasoningOutputTokens,totalTokens,retries,size_0,size_1,size_2,size_3
+B,267,267,267,0,207.482,169.711,7.595,7.416,9.5,21.812,5807965,5311088,0,104763,74501,5912728,0,0,267,0,0
+D,181,245,234,11,165.928,147.028,6.818,6.5,12.877,26.14,2967982,2576572,0,91014,66956,3058996,0,0,130,49,2
+E,152,208,194,14,117.248,96.462,5.784,5.391,10.164,20.032,2660839,2258516,0,62204,41933,2723043,0,0,110,42,0

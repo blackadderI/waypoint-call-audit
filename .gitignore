@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+replays/
+.venv/
+.DS_Store

@@ -1,0 +1,9 @@
+sample,arm,phase,episodes,without_lift,calls,W,G,Z,wait_s,tokens
+all,D,through_lift,12,0,101,126,25,0,1501.627,1671212
+all,D,after_lift,12,0,43,58,16,1,530.556,1011192
+all,E,through_lift,12,0,73,89,16,0,1062.403,1053186
+all,E,after_lift,12,0,37,50,14,1,401.771,758058
+joint,D,through_lift,10,0,70,90,20,0,1123.066,973801
+joint,D,after_lift,10,0,34,47,13,0,422.637,691097
+joint,E,through_lift,10,0,61,75,14,0,896.857,891676
+joint,E,after_lift,10,0,30,42,12,0,336.966,616462
